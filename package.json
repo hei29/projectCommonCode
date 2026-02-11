@@ -1,0 +1,27 @@
+{
+  "name": "projectcommoncode",
+  "version": "0.0.1",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hei29/projectCommonCode.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/hei29/projectCommonCode/issues"
+  },
+  "homepage": "https://github.com/hei29/projectCommonCode#readme",
+  "dependencies": {
+    "axios": "^1.13.5"
+  },
+  "devDependencies": {
+    "vite": "^7.3.1"
+  }
+}
